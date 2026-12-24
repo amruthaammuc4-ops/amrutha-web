@@ -417,3 +417,15 @@ nav a {
 nav a:hover {
     color: #ffe082;
 }
+.photo-box {
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
